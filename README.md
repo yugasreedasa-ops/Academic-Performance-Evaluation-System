@@ -49,7 +49,3 @@ The project uses Machine Learning techniques to help identify student performanc
 ### Development Tools
 - Jupyter Notebook
 - Git & GitHub
-
----
-
-## 📂 Project Structure
