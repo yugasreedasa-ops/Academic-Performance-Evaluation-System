@@ -8,6 +8,10 @@ The project uses Machine Learning techniques to help identify student performanc
 
 ---
 
+🌐 Live Demo
+
+🔗 **Streamlit App:** https://academic-performance-evaluation-system-qhjfjgdwush2fhcn6fksbt.streamlit.app/
+
 ## 🎯 Objectives
 
 - Predict students' final academic grades using Machine Learning.
